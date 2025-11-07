@@ -1,0 +1,25 @@
+{
+  "name": "server-homework",
+  "version": "1.0.0",
+  "description": "",
+  "private": "true",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ./index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LarysaLemeshuk/node-server-homework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LarysaLemeshuk/node-server-homework/issues"
+  },
+  "homepage": "https://github.com/LarysaLemeshuk/node-server-homework#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

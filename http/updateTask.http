@@ -1,0 +1,6 @@
+PUT http://localhost:5002/tasks/1
+Content-Type: application/json
+
+{
+  "isDone": true
+}
