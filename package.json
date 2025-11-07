@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/LarysaLemeshuk/node-server-homework#readme",
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "yup": "^1.7.1"
   }
 }
